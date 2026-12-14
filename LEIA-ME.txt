@@ -1,0 +1,24 @@
+CIEL AUTO PECAS LTDA — SITE INSTITUCIONAL
+
+Arquivos:
+- index.html
+- sobre.html
+- politica-de-privacidade.html
+- termos-de-uso.html
+
+Como visualizar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie os quatro arquivos para a mesma pasta no servidor/hospedagem.
+
+Dependências externas:
+- Bootstrap 5.3.3 via CDN
+- Bootstrap Icons via CDN
+- Fonte Manrope via Google Fonts
+- Fotografias ilustrativas servidas pelo Unsplash (URLs externas)
+
+Importante antes de anunciar:
+- Revise os textos legais com assessoria jurídica e confirme se refletem os tratamentos de dados e as práticas reais da empresa.
+- Se instalar Google Ads/Google Analytics, pixels, cookies de publicidade ou formulários, atualize a Política de Privacidade e implemente mecanismo de consentimento quando aplicável.
+- As imagens são ilustrativas e não comprovam estoque, marcas ou produtos específicos.
+- Confirme os dados cadastrais nos registros oficiais antes da publicação.

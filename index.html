@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ciel Auto Peças LTDA — comércio varejista de peças e acessórios novos para veículos automotores em São Paulo, SP.">
+  <meta name="theme-color" content="#101b2b">
+  <title>Ciel Auto Peças LTDA | Peças e acessórios automotivos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <style>
+    :root{--navy:#101b2b;--navy2:#192e45;--blue:#245276;--orange:#f28c28;--ink:#1d2938;--muted:#687789;--paper:#f4f6f8}
+    *{scroll-margin-top:90px} body{font-family:"Manrope",system-ui,sans-serif;color:var(--ink)}
+    .navbar{background:rgba(13,25,40,.97);backdrop-filter:blur(12px)} .navbar-brand{font-weight:800;letter-spacing:.02em}
+    .brand-orange{color:var(--orange)} .nav-link{color:#e5ebf1!important;font-weight:600}.nav-link:hover{color:var(--orange)!important}
+    .btn-orange{background:var(--orange);border-color:var(--orange);color:#172536;font-weight:800}.btn-orange:hover{background:#ffa044;border-color:#ffa044;color:#172536}
+    .hero{min-height:690px;display:flex;align-items:center;color:white;position:relative;background:linear-gradient(90deg,rgba(8,17,29,.94),rgba(8,17,29,.73) 55%,rgba(8,17,29,.18)),url("https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=2000&q=85") center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,var(--paper))}
+    .hero-content{position:relative;z-index:1;padding:140px 0 155px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800;color:var(--orange)}
+    h1,h2,h3{letter-spacing:-.035em}h1{font-weight:800;line-height:1.05;max-width:800px}.hero p{max-width:650px;color:#e2e8ef;font-size:1.12rem;line-height:1.8}
+    .section-pad{padding:88px 0}.soft{background:var(--paper)}.dark{background:var(--navy);color:white}
+    .section-title{font-weight:800}.lead-muted{color:var(--muted);max-width:720px}.dark .lead-muted{color:#c2ccd7}
+    .tile{width:54px;height:54px;display:grid;place-items:center;border-radius:16px;background:#fff0df;color:#d97716;font-size:1.45rem}
+    .feature,.info-panel{height:100%;padding:28px;border:1px solid #e8edf1;border-radius:20px;background:white;box-shadow:0 12px 34px rgba(16,35,55,.055)}
+    .feature h3{font-size:1.08rem;font-weight:800}.feature p{color:var(--muted);margin:0;line-height:1.7}
+    .about-img{min-height:430px;border-radius:24px;background:url("https://images.unsplash.com/photo-1613214150384-2f2f2e5c5d4a?auto=format&fit=crop&w=1200&q=85") center/cover}
+    .product-img{height:190px;width:100%;object-fit:cover;border-radius:15px}.product-card{height:100%;padding:18px;border-radius:20px;background:white;border:1px solid #e8edf1}
+    .product-card h3{font-size:1rem;font-weight:800;margin-top:17px}.product-card p{color:var(--muted);font-size:.9rem;margin:0}
+    .data-table th{color:#6b7888;font-weight:600;width:43%}.data-table td{font-weight:700;color:#1d2938}.data-table th,.data-table td{padding:12px 0;border-bottom:1px solid #edf0f3;vertical-align:top}
+    .contact-box{padding:clamp(28px,5vw,55px);border-radius:26px;color:white;background:linear-gradient(135deg,#214766,#101b2b)}
+    .contact-row{display:flex;gap:14px;margin:22px 0;color:#e4eaf0}.contact-row i{color:var(--orange);font-size:1.25rem}
+    footer{background:#0a1421;color:#aeb9c5}footer a{color:#e0e7ee;text-decoration:none}footer a:hover{color:var(--orange)}.footer-title{color:white;font-weight:800}
+    .legal-links a{display:inline-block;margin:0 12px 8px 0}.smallprint{font-size:.82rem;color:#aeb9c5}
+    @media(max-width:767px){.hero{min-height:620px}.hero-content{padding:120px 0 145px}.section-pad{padding:66px 0}.about-img{min-height:300px}}
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#inicio"><span class="brand-orange">CIEL</span> AUTO PEÇAS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir navegação"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categorias">Segmento</a></li>
+        <li class="nav-item"><a class="nav-link" href="#empresa">Empresa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-orange px-3" href="mailto:jose@uupsmiles.com">Enviar e-mail</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="container hero-content">
+    <div class="eyebrow mb-3"><i class="bi bi-gear-wide-connected me-2"></i> Ciel Auto Peças LTDA</div>
+    <h1 class="display-3 mb-4">O universo automotivo pede <span class="brand-orange">confiança</span> em cada detalhe.</h1>
+    <p class="mb-4">Atuação no comércio varejista de peças e acessórios novos para veículos automotores. Conheça nossa empresa, nossa trajetória e nossos canais de contato.</p>
+    <div class="d-flex flex-wrap gap-3">
+      <a class="btn btn-orange btn-lg px-4" href="#sobre">Conheça a empresa <i class="bi bi-arrow-right ms-2"></i></a>
+      <a class="btn btn-outline-light btn-lg px-4" href="#contato">Entre em contato</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="section-pad soft" id="sobre">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="eyebrow mb-3">Sobre a Ciel</div>
+        <h2 class="section-title display-5 mb-4">Uma história construída no segmento automotivo.</h2>
+        <p class="lead-muted">A Ciel Auto Peças LTDA é uma sociedade empresária limitada sediada em São Paulo, SP, constituída em 18 de agosto de 1994. Sua atividade principal informada é o comércio a varejo de peças e acessórios novos para veículos automotores.</p>
+        <p class="text-secondary lh-lg">Este site apresenta informações institucionais e cadastrais da empresa. Para confirmar disponibilidade, aplicação, especificações, valores e condições de fornecimento de qualquer item, fale diretamente com a equipe pelos contatos indicados nesta página.</p>
+        <a class="btn btn-dark mt-2" href="sobre.html">Leia mais sobre a empresa <i class="bi bi-arrow-up-right ms-1"></i></a>
+      </div>
+      <div class="col-lg-6"><div class="about-img" role="img" aria-label="Imagem ilustrativa de peças e manutenção automotiva"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="categorias">
+  <div class="container">
+    <div class="text-center mb-5">
+      <div class="eyebrow mb-3">Segmento de atuação</div>
+      <h2 class="section-title display-5 mb-3">Peças e acessórios para o universo automotivo</h2>
+      <p class="lead-muted mx-auto">A atividade econômica informada está relacionada ao comércio varejista de peças e acessórios novos para veículos automotores.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-4"><article class="product-card"><img class="product-img" src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=80" alt="Componentes e peças de automóvel" loading="lazy"><h3><i class="bi bi-gear-fill brand-orange me-2"></i>Peças automotivas</h3><p>Comércio varejista de peças novas para veículos automotores.</p></article></div>
+      <div class="col-sm-6 col-lg-4"><article class="product-card"><img class="product-img" src="https://images.unsplash.com/photo-1600661653561-629509216228?auto=format&fit=crop&w=800&q=80" alt="Acessórios e componentes automotivos" loading="lazy"><h3><i class="bi bi-tools brand-orange me-2"></i>Acessórios</h3><p>Acessórios novos destinados ao segmento de veículos automotores.</p></article></div>
+      <div class="col-sm-6 col-lg-4"><article class="product-card"><img class="product-img" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Veículo automotor" loading="lazy"><h3><i class="bi bi-car-front-fill brand-orange me-2"></i>Universo automotivo</h3><p>Atuação empresarial vinculada ao comércio de produtos automotivos.</p></article></div>
+    </div>
+    <p class="small text-secondary mt-3">Imagens ilustrativas. As imagens não representam necessariamente produtos disponíveis em estoque.</p>
+  </div>
+</section>
+
+<section class="section-pad dark">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-5"><div class="eyebrow mb-3">Nossa postura</div><h2 class="section-title display-5 mb-3">Informação clara. Relações transparentes.</h2><p class="lead-muted">Acreditamos que uma presença digital responsável começa por apresentar a empresa com clareza e facilitar o contato com o público.</p></div>
+      <div class="col-lg-7"><div class="row g-3">
+        <div class="col-sm-6"><div class="feature"><div class="tile mb-3"><i class="bi bi-building-check"></i></div><h3>Identificação empresarial</h3><p>Dados cadastrais organizados e acessíveis aos visitantes.</p></div></div>
+        <div class="col-sm-6"><div class="feature"><div class="tile mb-3"><i class="bi bi-chat-dots"></i></div><h3>Contato direto</h3><p>Canais para dúvidas e solicitações de informação.</p></div></div>
+        <div class="col-sm-6"><div class="feature"><div class="tile mb-3"><i class="bi bi-shield-check"></i></div><h3>Privacidade</h3><p>Informações sobre o tratamento de dados pessoais em política própria.</p></div></div>
+        <div class="col-sm-6"><div class="feature"><div class="tile mb-3"><i class="bi bi-file-earmark-text"></i></div><h3>Transparência</h3><p>Termos de uso e informações institucionais disponíveis no site.</p></div></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad soft" id="empresa">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5"><div class="eyebrow mb-3">Dados cadastrais</div><h2 class="section-title display-5 mb-3">Informações da empresa</h2><p class="lead-muted">Dados informados para identificação institucional da Ciel Auto Peças LTDA.</p></div>
+      <div class="col-lg-7"><div class="info-panel">
+        <div class="table-responsive"><table class="table table-borderless data-table mb-0"><tbody>
+          <tr><th>Razão social</th><td>Ciel Auto Peças LTDA</td></tr>
+          <tr><th>CNPJ</th><td>00.167.400/0001-96</td></tr>
+          <tr><th>Inscrição Estadual (SP)</th><td>114.176.091.118</td></tr>
+          <tr><th>Data de abertura</th><td>18/08/1994</td></tr>
+          <tr><th>Porte</th><td>Empresa de Pequeno Porte</td></tr>
+          <tr><th>Natureza jurídica</th><td>Sociedade Empresária Limitada</td></tr>
+          <tr><th>Capital social informado</th><td>R$ 30.000,00</td></tr>
+          <tr><th>Tipo</th><td>Matriz</td></tr>
+          <tr><th>Situação cadastral informada</th><td>Ativa</td></tr>
+          <tr><th>Data da situação</th><td>03/11/2005</td></tr>
+          <tr><th>Atividade principal (CNAE)</th><td>45.30-7-03 — Comércio a varejo de peças e acessórios novos para veículos automotores</td></tr>
+          <tr><th>Simples Nacional</th><td>Optante desde 01/07/2007 (conforme informação fornecida)</td></tr>
+        </tbody></table></div>
+        <p class="small text-secondary mt-3 mb-0">As informações cadastrais foram reproduzidas conforme os dados fornecidos pela empresa e podem ser confirmadas nos órgãos oficiais competentes.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="contato">
+  <div class="container">
+    <div class="contact-box">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="eyebrow mb-3">Fale com a Ciel</div>
+          <h2 class="section-title display-5 mb-3">Estamos à disposição para receber sua mensagem.</h2>
+          <p class="text-white-50">Entre em contato para solicitar informações institucionais ou esclarecer dúvidas sobre a empresa.</p>
+          <a class="btn btn-orange btn-lg mt-2" href="mailto:jose@uupsmiles.com">Enviar um e-mail <i class="bi bi-envelope ms-2"></i></a>
+        </div>
+        <div class="col-lg-6">
+          <div class="contact-row"><i class="bi bi-telephone"></i><div><strong class="d-block text-white">Telefone</strong><a class="link-light" href="tel:+551156615693">(11) 5661-5693</a></div></div>
+          <div class="contact-row"><i class="bi bi-envelope"></i><div><strong class="d-block text-white">E-mail</strong><a class="link-light" href="mailto:jose@uupsmiles.com">jose@uupsmiles.com</a></div></div>
+          <div class="contact-row"><i class="bi bi-geo-alt"></i><div><strong class="d-block text-white">Endereço</strong><span>Avenida Rodrigues Vilares, 31 — Jd. Iporanga<br>São Paulo — SP, CEP 04828-100</span></div></div>
+          <div class="contact-row"><i class="bi bi-building"></i><div><strong class="d-block text-white">Correspondência</strong><span>Ciel Auto Peças LTDA<br>Avenida Rodrigues Vilares, 31<br>Jd. Iporanga — São Paulo/SP<br>CEP 04828-100</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="footer-title fs-5 mb-2"><span class="brand-orange">CIEL</span> AUTO PEÇAS LTDA</div>
+        <p class="smallprint">Comércio a varejo de peças e acessórios novos para veículos automotores.</p>
+        <p class="smallprint mb-0">CNPJ: 00.167.400/0001-96</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="footer-title mb-3">Navegação</div>
+        <div class="d-flex flex-column gap-2 small"><a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#categorias">Segmento</a><a href="#empresa">Dados da empresa</a><a href="#contato">Contato</a></div>
+      </div>
+      <div class="col-6 col-lg-4">
+        <div class="footer-title mb-3">Informações legais</div>
+        <div class="d-flex flex-column gap-2 small"><a href="politica-de-privacidade.html">Política de Privacidade</a><a href="termos-de-uso.html">Termos de Uso</a><a href="sobre.html">Sobre a empresa</a></div>
+      </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="row g-3 smallprint">
+      <div class="col-lg-7">Avenida Rodrigues Vilares, 31 — Jd. Iporanga, São Paulo/SP — CEP 04828-100</div>
+      <div class="col-lg-5 text-lg-end">Telefone: (11) 5661-5693 · jose@uupsmiles.com</div>
+      <div class="col-12 text-center pt-2">© <span id="year"></span> Ciel Auto Peças LTDA. Todos os direitos reservados.</div>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
